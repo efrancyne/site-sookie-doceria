@@ -1,0 +1,18 @@
+COMO LIGAR O PAINEL (uma vez só, uns 5 minutos, grátis)
+
+1. Entre em sheets.google.com e crie uma planilha nova. Nome sugerido: "Pedidos Sookie".
+2. Na planilha: menu Extensões > Apps Script.
+3. Apague o que estiver lá, cole todo o conteúdo do arquivo Code.gs e troque
+   TROQUE-ESTE-PIN por uma senha sua (essa senha protege o painel).
+4. Clique em Implantar > Nova implantação > tipo "App da Web".
+   - Executar como: Eu
+   - Quem tem acesso: Qualquer pessoa
+   Clique em Implantar e autorize quando o Google pedir.
+5. Copie a "URL do app da Web" (termina em /exec).
+6. Abra o arquivo config.js do site e cole a URL entre as aspas de STATS_URL.
+7. Pronto: os pedidos passam a ser registrados. Seu painel fica em  admin.html
+   (endereço-do-site/admin.html). Ele pede o PIN. Pra ver o visual antes de ter
+   pedidos reais, abra admin.html?demo=1
+
+Se mudar o código do Code.gs depois, é preciso Implantar > Gerenciar implantações >
+editar > Nova versão.
